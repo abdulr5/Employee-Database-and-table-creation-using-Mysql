@@ -5,8 +5,7 @@
 **A hands-on MySQL project demonstrating core Data Definition Language (DDL) operations and relational constraints.**
 
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Workbench](https://img.shields.io/badge/MySQL%20Workbench-IDE-00758F?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL](https://img.shields.io/badge/Language-SQL%20(DDL)-orange?style=for-the-badge)
+
 
 </div>
 
